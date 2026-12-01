@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 1,
- "updated": "2026-12-01T18:18:54.157Z",
+ "rev": 2,
+ "updated": "2026-12-01T18:19:26.479Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -14,7 +14,7 @@
   "text": ""
  },
  "minVersion": null,
- "latestVersion": null,
+ "latestVersion": "1.4.0",
  "reportEmail": "atelec.devis@wanadoo.fr",
  "testers": {},
  "suppliers": [
