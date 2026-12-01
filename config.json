@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 2,
- "updated": "2026-12-01T18:19:26.479Z",
+ "rev": 3,
+ "updated": "2026-12-01T18:55:31.688Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -14,9 +14,14 @@
   "text": ""
  },
  "minVersion": null,
- "latestVersion": "1.4.0",
+ "latestVersion": "1.4.1",
  "reportEmail": "atelec.devis@wanadoo.fr",
- "testers": {},
+ "testers": {
+  "287d83a6e8aa1626b5ed8fb0239310a78cc12c717a35dbd9831ba48f423fe2f7": {
+   "exp": null,
+   "active": true
+  }
+ },
  "suppliers": [
   {
    "builtin": true,
@@ -134,7 +139,7 @@
    "id": "leroymerlin",
    "name": "Leroy Merlin",
    "prices": "TTC",
-   "search": "",
+   "search": "https://www.leroymerlin.fr/search?q={ref}",
    "shipFee": 0,
    "shipNote": "retrait magasin gratuit ; livraison dès 4,90 €",
    "shipVat": "TTC",
@@ -151,7 +156,7 @@
    "id": "castorama",
    "name": "Castorama",
    "prices": "TTC",
-   "search": "",
+   "search": "https://www.castorama.fr/search?term={ref}",
    "shipFee": 0,
    "shipNote": "retrait magasin gratuit",
    "shipVat": "TTC",
@@ -168,7 +173,7 @@
    "id": "tecnomat",
    "name": "Tecnomat",
    "prices": "TTC",
-   "search": "",
+   "search": "https://www.tecnomat.fr/search?q={ref}",
    "shipFee": 0,
    "shipNote": "ex-Bricoman ; retrait magasin gratuit",
    "shipVat": "TTC",
@@ -185,7 +190,7 @@
    "id": "bricodepot",
    "name": "Brico Dépôt",
    "prices": "TTC",
-   "search": "",
+   "search": "https://www.bricodepot.fr/?search-term={ref}",
    "shipFee": 0,
    "shipNote": "retrait magasin gratuit",
    "shipVat": "TTC",
