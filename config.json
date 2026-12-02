@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 10,
- "updated": "2026-12-02T23:17:20.004Z",
+ "rev": 11,
+ "updated": "2026-12-02T23:22:04.699Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -10,7 +10,7 @@
  },
  "message": {
   "enabled": true,
-  "level": "important",
+  "level": "info",
   "text": "Nouvelle mise à jour, pensez à la téléharger !"
  },
  "minVersion": null,
