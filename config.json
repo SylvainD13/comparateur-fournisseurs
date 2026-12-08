@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 15,
- "updated": "2026-12-08T21:23:41.722Z",
+ "rev": 16,
+ "updated": "2026-12-08T22:50:39.492Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -41,7 +41,7 @@
    "builtin": true,
    "cat": "pro",
    "color": "#e5d206",
-   "enabled": true,
+   "enabled": false,
    "franco": 0,
    "francoVat": "TTC",
    "id": "sonepar",
@@ -55,7 +55,7 @@
    "builtin": true,
    "cat": "pro",
    "color": "#f50025",
-   "enabled": true,
+   "enabled": false,
    "franco": 0,
    "francoVat": "TTC",
    "id": "yesss",
@@ -224,7 +224,7 @@
    "builtin": true,
    "cat": "pro",
    "color": "#e8590c",
-   "enabled": true,
+   "enabled": false,
    "franco": 0,
    "francoVat": "TTC",
    "id": "laplateforme",
@@ -239,7 +239,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#003f7d",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "cedeo",
@@ -256,7 +256,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#c8102e",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "richardson",
@@ -273,7 +273,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#0093d0",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "balitrand",
@@ -290,7 +290,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#e30613",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "prolians",
@@ -307,7 +307,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#00a0a0",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "cgr",
@@ -324,7 +324,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#1d3c78",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "first",
@@ -341,7 +341,7 @@
    "builtin": true,
    "cat": "plomb",
    "color": "#1f4e9c",
-   "enabled": false,
+   "enabled": true,
    "franco": 0,
    "francoVat": "TTC",
    "id": "bleurouge",
@@ -353,6 +353,239 @@
    "shipVat": "TTC",
    "site": "https://www.mybleurouge.fr",
    "type": "generic"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 15,
+   "shipVat": "TTC",
+   "franco": 149,
+   "francoVat": "TTC",
+   "id": "cigaleetfourmi",
+   "name": "Cigaleetfourmi.fr",
+   "color": "#c0803a",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.cigaleetfourmi.fr",
+   "search": "https://www.cigaleetfourmi.fr/recherche?controller=search&s={ref}",
+   "prices": "auto",
+   "shipNote": "franco dès 149 € (jusqu'à 1 t) ; en dessous, port calculé au panier : 15 € estimés"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 15,
+   "shipVat": "TTC",
+   "franco": 149,
+   "francoVat": "TTC",
+   "id": "ceramdecor",
+   "name": "Ceram-decor.fr",
+   "color": "#8d6e63",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.ceram-decor.fr",
+   "search": "https://www.ceram-decor.fr/recherche?controller=search&s={ref}",
+   "prices": "auto",
+   "francoMaxKg": 2300,
+   "shipNote": "franco dès 149 € TTC ; en dessous, port calculé au panier : 15 € estimés"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 15,
+   "shipVat": "TTC",
+   "franco": 0,
+   "francoVat": "TTC",
+   "id": "solceram",
+   "name": "Solutions-ceramiques.com",
+   "color": "#5d8aa8",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.solutions-ceramiques.com",
+   "search": "https://www.solutions-ceramiques.com/?s={ref}&post_type=product",
+   "prices": "auto",
+   "shipNote": "tarifs de port non publiés (calculés au panier) : 15 € estimés"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 15,
+   "shipVat": "TTC",
+   "franco": 0,
+   "francoVat": "TTC",
+   "id": "galeart",
+   "name": "Galeart.eu",
+   "color": "#7b5ea7",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.galeart.eu",
+   "search": "https://www.galeart.eu/?s={ref}&post_type=product",
+   "prices": "auto",
+   "shipNote": "port selon poids et pays, calculé au panier : 15 € estimés ; hors gabarit sur palette dès 72 €"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 22.5,
+   "shipVat": "TTC",
+   "franco": 149,
+   "francoVat": "TTC",
+   "id": "ceradel",
+   "name": "Ceradel.fr",
+   "color": "#b5651d",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://ceradel.fr",
+   "search": "https://ceradel.fr/search?q={ref}",
+   "prices": "auto",
+   "francoMaxKg": 30,
+   "shipKg": [
+    [
+     1.99,
+     9.9
+    ],
+    [
+     4.99,
+     12.5
+    ],
+    [
+     9.99,
+     18.5
+    ],
+    [
+     14.99,
+     22.5
+    ],
+    [
+     19.99,
+     25
+    ],
+    [
+     24.99,
+     30
+    ],
+    [
+     30,
+     35
+    ],
+    [
+     79.9,
+     39.9
+    ],
+    [
+     299,
+     49.9
+    ],
+    [
+     799,
+     69.9
+    ],
+    [
+     1499,
+     99
+    ]
+   ],
+   "shipNote": "grille au poids DPD Predict (domicile) ; franco dès 149 € jusqu'à 30 kg"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 11.66,
+   "shipVat": "TTC",
+   "franco": 129,
+   "francoVat": "TTC",
+   "id": "solargil",
+   "name": "Solargil.com",
+   "color": "#a0522d",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://solargil.com",
+   "search": "https://solargil.com/recherche?controller=search&s={ref}",
+   "prices": "auto",
+   "francoMaxKg": 28,
+   "shipKg": [
+    [
+     5,
+     9.62
+    ],
+    [
+     10,
+     10.9
+    ],
+    [
+     20,
+     12.4
+    ],
+    [
+     28,
+     13.75
+    ]
+   ],
+   "shipSplit": true,
+   "shipNote": "domicile 9,62 à 13,75 € selon poids (grille estimée, relais dès 5,59 €), colis de 28 kg max ; franco dès 129 € TTC jusqu'à 28 kg"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 15,
+   "shipVat": "TTC",
+   "franco": 149,
+   "francoVat": "TTC",
+   "id": "lescousins",
+   "name": "Lescousins.fr",
+   "color": "#6b8e23",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://lescousins.fr",
+   "search": "https://lescousins.fr/?s={ref}&post_type=product",
+   "prices": "auto",
+   "shipNote": "franco dès 149 € (colis) ou 900 € (transporteur) ; en dessous, port calculé au panier : 15 € estimés"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 6.9,
+   "shipVat": "TTC",
+   "franco": 99,
+   "francoVat": "TTC",
+   "id": "geantbeauxarts",
+   "name": "Geant-beaux-arts.fr",
+   "color": "#d81b60",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.geant-beaux-arts.fr",
+   "search": "https://www.geant-beaux-arts.fr/index.php?lang=0&cl=search&searchparam={ref}",
+   "prices": "auto",
+   "shipNote": "franco dès 99 € ; en dessous, port estimé 6,90 €"
+  },
+  {
+   "enabled": false,
+   "builtin": true,
+   "shipFee": 9.95,
+   "shipVat": "TTC",
+   "franco": 99,
+   "francoVat": "TTC",
+   "id": "boesner",
+   "name": "Boesner.fr",
+   "color": "#1565c0",
+   "type": "generic",
+   "cat": "ceram",
+   "site": "https://www.boesner.fr",
+   "search": "https://www.boesner.fr/recherche?controller=search&s={ref}",
+   "prices": "auto",
+   "francoMaxKg": 30,
+   "shipMaxKg": 30,
+   "shipAmt": [
+    [
+     75,
+     9.95
+    ],
+    [
+     99,
+     5.95
+    ]
+   ],
+   "shipNote": "9,95 € jusqu'à 75 €, 5,95 € de 75 à 99 €, offert dès 99 € (colis ≤ 30 kg)"
   }
  ],
  "deletedPresets": []
