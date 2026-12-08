@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 17,
- "updated": "2026-12-08T23:26:09.491Z",
+ "rev": 18,
+ "updated": "2026-12-08T23:44:19.463Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -14,7 +14,7 @@
   "text": "Nouvelle mise à jour, pensez à la téléharger !"
  },
  "minVersion": null,
- "latestVersion": "1.8.9",
+ "latestVersion": "1.9.8",
  "reportEmail": "atelec.devis@wanadoo.fr",
  "testers": {
   "287d83a6e8aa1626b5ed8fb0239310a78cc12c717a35dbd9831ba48f423fe2f7": {
