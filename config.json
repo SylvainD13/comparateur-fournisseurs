@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 21,
- "updated": "2026-12-09T22:45:23.540Z",
+ "rev": 22,
+ "updated": "2026-12-09T22:46:32.181Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -14,7 +14,7 @@
   "text": "Nouvelle mise à jour, pensez à la téléharger !"
  },
  "minVersion": null,
- "latestVersion": "1.9.8",
+ "latestVersion": "2.1.0",
  "reportEmail": "sylvaindevis13@gmail.com",
  "testers": {
   "287d83a6e8aa1626b5ed8fb0239310a78cc12c717a35dbd9831ba48f423fe2f7": {
