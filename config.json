@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 23,
- "updated": "2026-12-09T22:47:44.225Z",
+ "rev": 24,
+ "updated": "2026-12-09T22:55:58.669Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -16,6 +16,8 @@
  "minVersion": null,
  "latestVersion": "2.1.0",
  "reportEmail": "sylvaindevis13@gmail.com",
+ "storeUrl": "",
+ "edgeUrl": "",
  "testers": {
   "287d83a6e8aa1626b5ed8fb0239310a78cc12c717a35dbd9831ba48f423fe2f7": {
    "exp": null,
