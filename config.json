@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 25,
- "updated": "2026-12-09T23:00:18.651Z",
+ "rev": 26,
+ "updated": "2026-12-11T00:45:01.338Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -599,6 +599,36 @@
    "shipVat": "TTC",
    "site": "https://www.boesner.fr",
    "type": "generic"
+  },
+  {
+   "builtin": true,
+   "cat": "web",
+   "color": "#2e7d32",
+   "enabled": true,
+   "franco": 150,
+   "francoVat": "HT",
+   "id": "achatelectrique",
+   "name": "Achat-electrique.com",
+   "shipFee": 9.9,
+   "shipNote": "franco 150 € HT avec un compte pro (250 € TTC sinon) ; montant du port non publié : estimation à corriger",
+   "shipVat": "TTC",
+   "site": "https://www.achat-electrique.com",
+   "type": "prestashop"
+  },
+  {
+   "builtin": true,
+   "cat": "web",
+   "color": "#455a64",
+   "enabled": true,
+   "franco": 390,
+   "francoVat": "TTC",
+   "id": "blanchabitat",
+   "name": "Blanc-habitat.com",
+   "shipFee": 9.9,
+   "shipNote": "franco 390 € TTC ; montant du port non publié (selon poids) : estimation à corriger",
+   "shipVat": "TTC",
+   "site": "https://www.blanc-habitat.com",
+   "type": "prestashop"
   }
  ],
  "deletedPresets": []
