@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 26,
- "updated": "2026-12-11T00:45:01.338Z",
+ "rev": 27,
+ "updated": "2026-12-11T00:47:00.854Z",
  "adminHash": "bd5147e7495c3c59f5a5e937b95723b1063d47396fc90a9ec71c70f1b49329d0",
  "beta": {
   "enabled": true,
@@ -14,7 +14,7 @@
   "text": "Nouvelle mise à jour, pensez à la télécharger !"
  },
  "minVersion": null,
- "latestVersion": "2.2.0",
+ "latestVersion": "2.3.7",
  "reportEmail": "sylvaindevis13@gmail.com",
  "storeUrl": "",
  "edgeUrl": "",
