@@ -1,7 +1,7 @@
 {
  "app": "comparateur-fournisseurs",
- "rev": 30,
- "updated": "2026-12-18T15:38:54.079Z",
+ "rev": 31,
+ "updated": "2026-12-18T15:41:27.550Z",
  "adminHash": "4c36a161662dd9f667d355171890e063502ad34c7fd86348bcd9ba08fa2a034d",
  "beta": {
   "enabled": true,
